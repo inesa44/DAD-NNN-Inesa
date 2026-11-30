@@ -40,22 +40,46 @@ Mon projet actuel explore les thèmes de la mémoire et de la nostalgie : la man
 
 #### Sujet du projet
 
-- **HICHEL :**
-- **Description du projet (environ 150 mots) :**
+- **HICHEL**
+
+La mémoire n’est pas un enregistrement fidèle du passé. Chaque fois que nous nous souvenons, nous reconstruisons nos souvenirs : certains détails disparaissent, d’autres se transforment ou s’idéalisent avec le temps. La nostalgie nous pousse à conserver ces fragments, parfois davantage attachés à l’image que nous nous faisons du passé qu’à ce que nous avons réellement vécu.
+
+À travers ce projet, je souhaite explorer les mécanismes de reconstruction et de déformation de la mémoire, ainsi que notre rapport émotionnel aux objets qui portent nos souvenirs.
+
+Le projet prendra la forme d’une expérience numérique interactive, dans laquelle le joueur sera invité à reconstituer des fragments de souvenirs à partir d’objets présents dans un espace. En faisant pivoter, défiler et manipuler ces fragments, il découvrira différentes informations selon ses choix. Chaque reconstruction deviendra ainsi une interprétation personnelle du passé, entre mémoire, oubli et imagination.
+
+L’objectif est d’interroger la frontière entre le souvenir réel et celui que nous inventons.
+
 
 #### Thématiques de recherche
 
 - **Thématiques que vous souhaitez explorer :**
+
+Je souhaite explorer les thèmes de la mémoire, de la nostalgie et de leur influence sur notre rapport au présent. 
 - **Pourquoi cette thématique vous intéresse-t-elle ? (environ 100 mots) :**
+
+Je m’intéresse particulièrement à la manière dont les souvenirs évoluent avec le temps, à leur idéalisation et à la place qu’ils occupent dans notre vie quotidienne.
+
+J’ai toujours été attachée aux objets et aux souvenirs qu’ils peuvent contenir. Pour moi, certains objets ont une valeur qui dépasse largement leur fonction : ils deviennent des témoins de moments vécus, de personnes ou de périodes de notre vie. Au fil des années, j’ai également remarqué un intérêt grandissant pour la nostalgie autour de moi, notamment à travers la culture, les objets et les références au passé. Cela m’amène à me demander si cet attachement est toujours bénéfique. Cherchons-nous parfois refuge dans une vision idéalisée de nos souvenirs pour échapper aux difficultés du présent ? Jusqu’où peut-on s’accrocher au passé sans oublier de vivre le présent ?
 
 #### Outils et techniques
 
 - **Outils que vous comptez utiliser (logiciels, langages de programmation, etc.) :**
+
+Je souhaite principalement travailler sur la création visuelle en 2D et en 3D, en utilisant Procreate pour réaliser les illustrations, les croquis et les recherches graphiques, ainsi que Blender pour explorer la modélisation et la création d’éléments en 3D. Je voudrais également expérimenter la programmation avec p5.js afin de développer les interactions de mon projet, ainsi qu’utiliser HTML et CSS pour construire son interface. Je reste ouverte à la découverte d’autres logiciels et outils au cours du développement.
 - **Techniques spécifiques que vous souhaitez maîtriser ou expérimenter :**
+
+Je souhaite expérimenter différentes formes de narration interactive, la manipulation et la reconstruction de fragments visuels à travers le mouvement, la rotation et le zoom. Je voudrais également travailler sur les effets de déformation, de répétition et de superposition des images, ainsi que sur la création d’un espace numérique immersif mêlant illustration, 2D et 3D. 
 
 #### Références artistiques
 
 - **Argumentaire expliquant la pertinence de votre projet (environ 150 mots) :**
+
+La nostalgie occupe une place importante dans notre société contemporaine. Dans un monde marqué par des changements rapides et une certaine incertitude, le passé devient souvent une source de réconfort et de stabilité. Cet intérêt se manifeste notamment à travers le retour des anciennes technologies, des jeux vidéo, des objets vintage et des références culturelles des décennies précédentes.
+
+Cependant, notre mémoire ne conserve pas une image exacte du passé. Les souvenirs évoluent, certains détails disparaissent et d’autres sont idéalisés avec le temps. Cette tendance est également exploitée par les entreprises, qui utilisent la nostalgie comme un moyen de créer un lien émotionnel avec les consommateurs et de transformer les souvenirs en produits.
+
+Cette omniprésence de la nostalgie soulève des questions sur notre rapport au temps et à la réalité. À force de rechercher du réconfort dans le passé, nous risquons parfois d'en oublier les aspects négatifs et de percevoir le présent de manière moins favorable. Il devient alors important de comprendre pourquoi nous idéalisons certaines périodes de notre vie et dans quelle mesure cette vision influence nos émotions, nos choix et notre perception du monde actuel.
 - **Références artistiques qui inspirent votre travail (livres, artistes, œuvres, etc.) :**
 
 
@@ -99,6 +123,10 @@ Mon projet actuel explore les thèmes de la mémoire et de la nostalgie : la man
 24/11/2026Jour 2 : Réflexion sur les mécanismes du projet, nouveau croquis, création d’un mood board
 
 25/11/2026Jour 3 : Recherches approfondies sur le thème de la nostalgie : sa pertinence et son influence. Ajout d’une fiche de références
+
+27/11/2026Jour 4 : J’ai réalisé des concept arts pour l’espace du grenier afin de mieux définir l’ambiance et le style visuel que je souhaite développer. J’ai également trouvé plusieurs nouvelles références qui m’ont inspirée pour la suite du projet.
+
+Enfin, j’ai continué à expérimenter avec le code p5.js, notamment avec la déformation des fragments de souvenirs à l’aide de la souris. J’ai testé différentes façons de déplacer et de modifier les parties d’une image.
 
 - **Ce que j'ai fait :**
 - **Problèmes rencontrés :**

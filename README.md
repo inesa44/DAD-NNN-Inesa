@@ -144,4 +144,15 @@ Quelques expériences sur *editor.p5js.org* avec la déformation de fragments d'
 
 ![test 1](images/test1.png)
 ![test 2](images/test2.png)
-![test 3](images/test.png)
+![test 3](images/test3.png)
+
+# JOUR 5 — 30.11.2026
+![test 4](images/test4.png)
+![test 5](images/test5.png)
+![test 6](images/test6.png)
+
+Aujourd'hui, j'ai poursuivi mes recherches autour de la mémoire, de la nostalgie et de la transformation des souvenirs. J'ai commencé à explorer différentes pistes dans l'art contemporain afin de découvrir des approches visuelles et plastiques qui pourraient nourrir mon projet.
+
+J'ai également pris du recul sur mes premières propositions et commencé à réfléchir davantage au lien entre mon sujet, mes références artistiques et les choix plastiques que je souhaite développer.
+
+![recherche](images/screen.png)
