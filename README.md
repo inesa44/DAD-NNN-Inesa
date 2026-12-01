@@ -155,4 +155,40 @@ Aujourd'hui, j'ai poursuivi mes recherches autour de la mémoire, de la nostalgi
 
 J'ai également pris du recul sur mes premières propositions et commencé à réfléchir davantage au lien entre mon sujet, mes références artistiques et les choix plastiques que je souhaite développer.
 
-![recherche](images/screen.png)
+![recherche 1](images/screen.png)
+
+# JOUR 6 — 31.12.2026
+
+![recherche 2](images/screen2.png)
+![recherche 3](images/screen3.png)
+
+Je considère la mémoire comme un processus de reconstruction permanente. Avec le temps, nos souvenirs ne restent pas intacts : ils évoluent, se transforment et se recomposent.
+
+Lorsque nous essayons de nous rappeler un événement, nous tentons de reconstruire une image à partir de fragments conservés en mémoire. Ces fragments peuvent être déplacés, réorganisés et superposés, dans une tentative de retrouver leur position initiale.
+
+Cependant, cette reconstruction n'est jamais totalement fidèle à l'événement d'origine. Les émotions, les expériences vécues et le temps peuvent modifier notre perception du passé. Certains détails peuvent être déformés, amplifiés ou mélangés à d'autres souvenirs. Il arrive également que certains fragments deviennent temporairement ou définitivement inaccessibles.
+
+Le souvenir que nous conservons n'est pas nécessairement une reproduction fidèle de ce que nous avons vécu, mais une nouvelle construction, constamment influencée par notre présent.
+
+**mots-clés**
+- fragmentation 
+
+- conservation 
+
+- reconstruction 
+
+- étagement / chevauchement
+
+![code test 1](images/code-test1.png)
+![code test 1](images/photos/photos1.png)
+![code test 1](images/photos/photo-test0.png)
+
+développement de la transformation de la mémoire accentuelle par la superposition et la fragmentation de plusieurs souvenirs
+
+![code test 1](images/photos/photo-test1.png)
+
+
+- Présentation de mes premières expérimentations de mixage et de superposition de photographies personnelles prises à différentes périodes.
+- Réflexion sur de nouvelles pistes : travailler avec des souvenirs liés à des lieux, des objets et des émotions.
+- Recherche d’un lien entre le contenu du souvenir et les effets générés par le code.
+- Réflexion sur l’utilisation de mes anciens dessins comme matériau pour de nouvelles expérimentations.
