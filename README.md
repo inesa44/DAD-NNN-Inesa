@@ -159,7 +159,7 @@ J'ai également pris du recul sur mes premières propositions et commencé à r�
 
 ![recherche 1](images/screen.png)
 
-# JOUR 6 — 31.12.2026
+# JOUR 6 — 1.12.2026
 
 ![recherche 2](images/screen2.png)
 ![recherche 3](images/screen3.png)
@@ -199,3 +199,7 @@ https://editor.p5js.org/zoyasotnikova3/sketches/oWpyvdZ2J
 - Réflexion sur de nouvelles pistes : travailler avec des souvenirs liés à des lieux, des objets et des émotions.
 - Recherche d’un lien entre le contenu du souvenir et les effets générés par le code.
 - Réflexion sur l’utilisation de mes anciens dessins comme matériau pour de nouvelles expérimentations.
+
+# JOUR 7 — 2.12.2026
+![code test 2](images/code-test2.png)
+![code test 3](images/code-test3.png)
