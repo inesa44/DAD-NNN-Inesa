@@ -82,6 +82,10 @@ Cependant, notre mémoire ne conserve pas une image exacte du passé. Les souven
 Cette omniprésence de la nostalgie soulève des questions sur notre rapport au temps et à la réalité. À force de rechercher du réconfort dans le passé, nous risquons parfois d'en oublier les aspects négatifs et de percevoir le présent de manière moins favorable. Il devient alors important de comprendre pourquoi nous idéalisons certaines périodes de notre vie et dans quelle mesure cette vision influence nos émotions, nos choix et notre perception du monde actuel.
 - **Références artistiques qui inspirent votre travail (livres, artistes, œuvres, etc.) :**
 
+![recherche 1](images/screen.png)
+![recherche 2](images/screen2.png)
+![recherche 3](images/screen3.png)
+
 
 
 ## Actions
@@ -120,13 +124,21 @@ Cette omniprésence de la nostalgie soulève des questions sur notre rapport au 
 ### JJ/MM/AAAA
 23/11/2026 Jour 1 : Choix d’un thème, croquis préparatoires
 
-24/11/2026Jour 2 : Réflexion sur les mécanismes du projet, nouveau croquis, création d’un mood board
+24/11/2026 Jour 2 : Réflexion sur les mécanismes du projet, nouveau croquis, création d’un mood board
 
-25/11/2026Jour 3 : Recherches approfondies sur le thème de la nostalgie : sa pertinence et son influence. Ajout d’une fiche de références
+25/11/2026 Jour 3 : Recherches approfondies sur le thème de la nostalgie : sa pertinence et son influence. Ajout d’une fiche de références
 
-27/11/2026Jour 4 : J’ai réalisé des concept arts pour l’espace du grenier afin de mieux définir l’ambiance et le style visuel que je souhaite développer. J’ai également trouvé plusieurs nouvelles références qui m’ont inspirée pour la suite du projet.
+27/11/2026 Jour 4 : J’ai réalisé des concept arts pour l’espace du grenier afin de mieux définir l’ambiance et le style visuel que je souhaite développer. J’ai également trouvé plusieurs nouvelles références qui m’ont inspirée pour la suite du projet.
 
 Enfin, j’ai continué à expérimenter avec le code p5.js, notamment avec la déformation des fragments de souvenirs à l’aide de la souris. J’ai testé différentes façons de déplacer et de modifier les parties d’une image.
+
+30/11/2026 Jour 5 : Aujourd'hui, j'ai poursuivi mes recherches autour de la mémoire, de la nostalgie et de la transformation des souvenirs.
+
+1/12/2026 Jour 6 : 
+- Présentation de mes premières expérimentations de mixage et de superposition de photographies personnelles prises à différentes périodes.
+- Réflexion sur de nouvelles pistes : travailler avec des souvenirs liés à des lieux, des objets et des émotions.
+- Recherche d’un lien entre le contenu du souvenir et les effets générés par le code.
+- Réflexion sur l’utilisation de mes anciens dessins comme matériau pour de nouvelles expérimentations.
 
 - **Ce que j'ai fait :**
 - **Problèmes rencontrés :**

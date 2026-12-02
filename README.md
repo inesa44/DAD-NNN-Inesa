@@ -151,6 +151,8 @@ Quelques expériences sur *editor.p5js.org* avec la déformation de fragments d'
 ![test 5](images/test5.png)
 ![test 6](images/test6.png)
 
+(https://editor.p5js.org/zoyasotnikova3/sketches/ascMIDaqP)
+
 Aujourd'hui, j'ai poursuivi mes recherches autour de la mémoire, de la nostalgie et de la transformation des souvenirs. J'ai commencé à explorer différentes pistes dans l'art contemporain afin de découvrir des approches visuelles et plastiques qui pourraient nourrir mon projet.
 
 J'ai également pris du recul sur mes premières propositions et commencé à réfléchir davantage au lien entre mon sujet, mes références artistiques et les choix plastiques que je souhaite développer.
@@ -180,12 +182,17 @@ Le souvenir que nous conservons n'est pas nécessairement une reproduction fidè
 - étagement / chevauchement
 
 ![code test 1](images/code-test1.png)
+https://editor.p5js.org/zoyasotnikova3/sketches/WZ1A6LLnt
+
 ![code test 1](images/photos/photos1.png)
+
 ![code test 1](images/photos/photo-test0.png)
+https://editor.p5js.org/zoyasotnikova3/sketches/M87Fwu9xm
 
 développement de la transformation de la mémoire accentuelle par la superposition et la fragmentation de plusieurs souvenirs
 
 ![code test 1](images/photos/photo-test1.png)
+https://editor.p5js.org/zoyasotnikova3/sketches/oWpyvdZ2J
 
 
 - Présentation de mes premières expérimentations de mixage et de superposition de photographies personnelles prises à différentes périodes.
