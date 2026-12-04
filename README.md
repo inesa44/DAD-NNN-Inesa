@@ -201,5 +201,56 @@ https://editor.p5js.org/zoyasotnikova3/sketches/oWpyvdZ2J
 - Réflexion sur l’utilisation de mes anciens dessins comme matériau pour de nouvelles expérimentations.
 
 # JOUR 7 — 2.12.2026
+
+Un même souvenir peut exister sous plusieurs formes visuelles. Sa perception varie selon l'état émotionnel, le temps, les associations et l'expérience personnelle.
+
+Une archive numérique devient un espace où les photographies subissent diverses transformations algorithmiques. Le code n'est pas un simple outil de traitement d'image, mais un mécanisme unique de reconstruction de la mémoire.
+
+Point important : une photographie n'est pas un souvenir en soi. C'est simplement la trace visuelle d'un événement. La façon dont une personne la perçoit, l'interprète et s'en souvient peut évoluer.
+
 ![code test 2](images/code-test2.png)
 ![code test 3](images/code-test3.png)
+
+
+# JOUR 8 — 4.12.2026
+
+![code test 4](images/code-test4.png)
+![code test 5](images/code-test5.png)
+![code test 6](images/code-test6.png)
+![code test 7](images/code-test7.png)
+
+Aujourd’hui, j’ai poursuivi mes expérimentations visuelles avec p5.js à partir de plusieurs photographies personnelles (memo1.jpg, memo2.jpg, memo3.jpg, memo4.jpg).
+
+J’ai travaillé sur la superposition de plusieurs images afin de créer une composition qui évoque l’accumulation de souvenirs. La première photographie reste la plus visible, tandis que les suivantes apparaissent avec une opacité réduite. L’objectif est de montrer comment plusieurs souvenirs peuvent coexister, se mélanger et modifier la perception d’une image initiale.
+
+J’ai également commencé à expérimenter avec un shader GLSL intégré directement dans le code p5.js. Il permet de transformer l’image en temps réel :
+- Déformation : déplacement de certaines parties de l’image, avec des mouvements irréguliers.
+- Fragmentation : division visuelle de l’image en petites zones qui peuvent être déplacées et décalées.
+- Bandes horizontales : apparition de décalages qui perturbent la continuité de la photographie.
+
+![code test 8](images/code-test8.png)
+![code test 9](images/code-test9.png)
+
+J’ai mis en place des commandes au clavier pour modifier ces effets pendant l’expérimentation :
+- Espace : ajouter une nouvelle photographie à la composition.
+- Flèches gauche / droite : modifier le niveau de déformation.
+- Flèches haut / bas : modifier le niveau de fragmentation.
+- R : réinitialiser l’expérience.
+Les captures d’écran jointes montrent les différentes étapes de mes essais et les résultats visuels obtenus. J’ai notamment travaillé sur le comportement des images superposées et sur la manière dont les transformations peuvent altérer leur apparence.
+Difficultés rencontrées
+Une partie du travail a consisté à corriger et simplifier le code. J’ai rencontré plusieurs problèmes liés au chargement des photographies, aux fonctions de p5.js et à la gestion des commandes clavier.
+
+J’ai aussi constaté que la superposition de photographies et leur fragmentation sont deux phénomènes visuels différents. Je souhaite donc approfondir leur interaction plutôt que de me limiter à une simple accumulation d’images.
+Pistes pour la suite
+Je souhaite continuer à développer ces expérimentations en travaillant sur une fragmentation plus visible et plus libre. L’idée serait que différentes parties d’une photographie puissent se mélanger avec des fragments d’autres images, au lieu de simplement superposer les photographies entières.
+
+Je voudrais également explorer plusieurs possibilités :
+- Faire apparaître des fragments provenant de différents souvenirs dans une même composition.
+- Superposer certaines zones tout en laissant d’autres images fragmentées.
+- Modifier la déformation et la disposition des fragments de manière interactive.
+- Observer comment une image initiale devient progressivement difficile à reconnaître.
+L’objectif est de créer une archive visuelle instable, dans laquelle les photographies ne sont pas conservées telles quelles, mais transformées par des mécanismes qui évoquent la reconstruction, la perte et la déformation des souvenirs.
+
+..........................
+
+Réflexion autour d'une nouvelle direction pour le projet final : la création d'une archive numérique collective de souvenirs, sous la forme d'une carte interactive où les fragments déposés par différents utilisateurs pourraient se mélanger et évoluer continuellement.
