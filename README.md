@@ -254,3 +254,28 @@ L’objectif est de créer une archive visuelle instable, dans laquelle les phot
 ..........................
 
 Réflexion autour d'une nouvelle direction pour le projet final : la création d'une archive numérique collective de souvenirs, sous la forme d'une carte interactive où les fragments déposés par différents utilisateurs pourraient se mélanger et évoluer continuellement.
+
+# JOUR 9 — 7.12.2026
+
+### Planifier pour aujourd'hui
+
+- discuter des projets futurs avec le professeur
+- réfléchissez à l'apparence du projet lors du rendu
+- continuer à expérimenter avec le code / ajouter plus de mouvement
+- préparer des captures d'écran pour la galerie / imprimer
+- préparez une vidéo !!!!!
+
+
+J’ai décidé de revenir à l’une des premières versions de mon code et de la développer davantage. J’ai ajouté un mouvement automatique ainsi qu’un bouton permettant de charger de nouvelles photographies, sans limiter le nombre de souvenirs intégrés à l’expérimentation. L’objectif était de donner plus de liberté à la composition.
+
+J’ai développé plusieurs fonctionnalités :
+- Fragmentation automatique : une zone de l’image se déplace seule sur le canvas et déforme progressivement les fragments photographiques.
+- Contrôle manuel : je peux reprendre le contrôle de cette zone avec la souris et choisir moi-même les parties à déformer.
+- Superposition : possibilité de créer plusieurs couches de souvenirs pour obtenir une image plus complexe.
+- Réinitialisation : revenir à la composition initiale avec les photographies chargées.
+- Enregistrement : sauvegarder le résultat final sous forme d’image PNG.
+
+L’expérimentation a donné un résultat particulièrement intéressant. Je joins ci-dessous des captures d’écran pour montrer les différentes transformations obtenues.
+
+Lien vers l’expérimentation : https://editor.p5js.org/zoyasotnikova3/sketches/sSbKavbO5
+

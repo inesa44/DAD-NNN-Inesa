@@ -24,14 +24,23 @@ Mon projet actuel explore les thèmes de la mémoire et de la nostalgie : la man
 
 **CODE CRÉATIF**
 
+J’ai des connaissances de base en programmation, mais j’ai encore des difficultés à écrire du code de manière autonome, notamment en JavaScript. Je consulte parfois ChatGPT pour approfondir certains points, mais j’essaie toujours de comprendre le fonctionnement de mon code. Je prends des notes et j’organise mon code afin de mieux m’y retrouver et de pouvoir le modifier plus facilement par la suite.
+
 **GIT ET VERSIONING**
+
+Je connaissais déjà Git de nom, mais je n’avais jamais eu l’occasion de l’utiliser. Je me suis cependant rapidement familiarisée avec cet outil. J’aime beaucoup organiser mes recherches et suivre leur évolution, et je trouve que Git est particulièrement intéressant pour cela.
 
 **INTERACTIVITÉ ET RENDU TEMPS RÉEL**
 
+J’ai déjà eu quelques expériences et réalisé de petits projets dans ce domaine. Même si mon expérience reste limitée, je suis contente d’avoir l’occasion d’expérimenter à nouveau et d’approfondir mes connaissances.
+
 **INSTALLATION ET MISE EN ESPACE**
+
+J’ai encore très peu d’expérience avec les installations numériques, mais ce domaine m’a toujours intéressée. J’aime observer ce type de projets et avoir l’occasion de les tester. Au cours de mes études, j’ai souvent travaillé sur des projets impliquant l’espace et l’installation. Je pense avoir acquis suffisamment de compétences pour participer à ce type de travail. Ce sont des expériences que j’ai toujours trouvées très intéressantes et stimulantes.
 
 **PRÉSENTATION ET ARGUMENTATION**
 
+En général, je prépare mon texte à l’avance et je m’entraîne plusieurs jours avant une présentation, notamment pour travailler ma prononciation en français. J’essaie progressivement de moins dépendre de mes notes et de gagner en spontanéité, afin de présenter mes projets de manière plus naturelle et plus fluide.
 
 
 ## Projets
@@ -122,23 +131,47 @@ Cette omniprésence de la nostalgie soulève des questions sur notre rapport au 
 ## Journal de bord
 
 ### JJ/MM/AAAA
-23/11/2026 Jour 1 : Choix d’un thème, croquis préparatoires
+23/11/2026 Jour 1 : 
 
-24/11/2026 Jour 2 : Réflexion sur les mécanismes du projet, nouveau croquis, création d’un mood board
+- Choix d’un thème, croquis préparatoires
 
-25/11/2026 Jour 3 : Recherches approfondies sur le thème de la nostalgie : sa pertinence et son influence. Ajout d’une fiche de références
+24/11/2026 Jour 2 : 
 
-27/11/2026 Jour 4 : J’ai réalisé des concept arts pour l’espace du grenier afin de mieux définir l’ambiance et le style visuel que je souhaite développer. J’ai également trouvé plusieurs nouvelles références qui m’ont inspirée pour la suite du projet.
+- Réflexion sur les mécanismes du projet, nouveau croquis, création d’un mood board
 
-Enfin, j’ai continué à expérimenter avec le code p5.js, notamment avec la déformation des fragments de souvenirs à l’aide de la souris. J’ai testé différentes façons de déplacer et de modifier les parties d’une image.
+25/11/2026 Jour 3 : 
 
-30/11/2026 Jour 5 : Aujourd'hui, j'ai poursuivi mes recherches autour de la mémoire, de la nostalgie et de la transformation des souvenirs.
+- Recherches approfondies sur le thème de la nostalgie : sa pertinence et son influence. Ajout d’une fiche de références
+
+27/11/2026 Jour 4 : 
+
+- J’ai réalisé des concept arts pour l’espace du grenier afin de mieux définir l’ambiance et le style visuel que je souhaite développer. J’ai également trouvé plusieurs nouvelles références qui m’ont inspirée pour la suite du projet.
+
+- Enfin, j’ai continué à expérimenter avec le code p5.js, notamment avec la déformation des fragments de souvenirs à l’aide de la souris. J’ai testé différentes façons de déplacer et de modifier les parties d’une image.
+
+30/11/2026 Jour 5 : 
+
+- Aujourd'hui, j'ai poursuivi mes recherches autour de la mémoire, de la nostalgie et de la transformation des souvenirs.
 
 1/12/2026 Jour 6 : 
 - Présentation de mes premières expérimentations de mixage et de superposition de photographies personnelles prises à différentes périodes.
 - Réflexion sur de nouvelles pistes : travailler avec des souvenirs liés à des lieux, des objets et des émotions.
 - Recherche d’un lien entre le contenu du souvenir et les effets générés par le code.
 - Réflexion sur l’utilisation de mes anciens dessins comme matériau pour de nouvelles expérimentations.
+
+2.12.2026 Jour 7 :
+
+- Aujourd’hui, nous avons présenté brièvement nos projets. J’ai trouvé intéressant d’observer le travail des autres membres du groupe et de repérer certains aspects que je pourrais améliorer dans mon propre travail, notamment la recherche de références et la manière de les présenter correctement.
+
+- Concernant les difficultés rencontrées, je me suis rendu compte que les trois minutes accordées à la présentation n’étaient pas suffisantes pour expliquer mon projet comme je le souhaitais. Je dois donc mieux organiser mon discours afin de présenter mon travail de manière plus concise et plus claire.
+
+4.12.2026 Jour 8 :
+
+- J’ai poursuivi mes expérimentations visuelles avec p5.js à partir de photographies personnelles. J’ai également ajouté des commandes clavier pour contrôler ces effets.
+
+- J’ai rencontré quelques problèmes liés au chargement des images, aux fonctions de p5.js et à la gestion des commandes clavier. J’ai également constaté que la superposition et la fragmentation nécessitent des approches visuelles différentes.
+
+- Je souhaite rendre la fragmentation plus libre, en mélangeant des fragments provenant de différentes photographies. J’envisage également une nouvelle direction pour mon projet final : une archive numérique collective de souvenirs, sous la forme d’une carte interactive où les fragments déposés par différents utilisateurs pourraient se mélanger et évoluer continuellement.
 
 - **Ce que j'ai fait :**
 - **Problèmes rencontrés :**
