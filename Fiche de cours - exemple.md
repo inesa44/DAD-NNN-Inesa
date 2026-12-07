@@ -173,6 +173,13 @@ Cette omniprésence de la nostalgie soulève des questions sur notre rapport au 
 
 - Je souhaite rendre la fragmentation plus libre, en mélangeant des fragments provenant de différentes photographies. J’envisage également une nouvelle direction pour mon projet final : une archive numérique collective de souvenirs, sous la forme d’une carte interactive où les fragments déposés par différents utilisateurs pourraient se mélanger et évoluer continuellement.
 
+7.12.2026 Jour 8 :
+
+- Aujourd’hui, j’ai poursuivi le développement de mon code en ajoutant un mouvement automatique à la zone de fragmentation. J’ai également ajouté la possibilité de charger plusieurs photographies, de les superposer et de sauvegarder le résultat final.
+
+- J’ai aussi réfléchi à la présentation de mon travail sous forme d’installation. L’idée serait de disposer plusieurs écrans à différentes hauteurs, comme des souvenirs placés à différents niveaux.
+
+- Une difficulté concerne le contrôle des écrans : je souhaitais utiliser un seul clavier pour contrôler les trois expérimentations, mais cette solution est complexe à mettre en place et demande du temps. J’ai donc envisagé une alternative : préparer plusieurs vidéos en boucle, chacune présentant une méthode différente de déformation.
 - **Ce que j'ai fait :**
 - **Problèmes rencontrés :**
 - **Prochaine étape :**

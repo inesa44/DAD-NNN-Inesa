@@ -277,5 +277,12 @@ J’ai développé plusieurs fonctionnalités :
 
 L’expérimentation a donné un résultat particulièrement intéressant. Je joins ci-dessous des captures d’écran pour montrer les différentes transformations obtenues.
 
+![code test 10](images/code-test10.png)
+![code test 11](images/code-test11.png)
+https://github.com/inesa44/DAD-NNN-Inesa/tree/main/images/code
+
 Lien vers l’expérimentation : https://editor.p5js.org/zoyasotnikova3/sketches/sSbKavbO5
 
+L’idée serait de disposer plusieurs écrans à différentes hauteurs, comme des souvenirs placés à différents niveaux.
+
+![sketch](images/sketch0.png)
