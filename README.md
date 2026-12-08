@@ -262,8 +262,6 @@ Réflexion autour d'une nouvelle direction pour le projet final : la création d
 - discuter des projets futurs avec le professeur
 - réfléchissez à l'apparence du projet lors du rendu
 - continuer à expérimenter avec le code / ajouter plus de mouvement
-- préparer des captures d'écran pour la galerie / imprimer
-- préparez une vidéo !!!!!
 
 
 J’ai décidé de revenir à l’une des premières versions de mon code et de la développer davantage. J’ai ajouté un mouvement automatique ainsi qu’un bouton permettant de charger de nouvelles photographies, sans limiter le nombre de souvenirs intégrés à l’expérimentation. L’objectif était de donner plus de liberté à la composition.
@@ -286,3 +284,23 @@ Lien vers l’expérimentation : https://editor.p5js.org/zoyasotnikova3/sketches
 L’idée serait de disposer plusieurs écrans à différentes hauteurs, comme des souvenirs placés à différents niveaux.
 
 ![sketch](images/sketch0.png)
+
+# JOUR 10 — 8.12.2026
+
+### Planifier pour aujourd'hui
+
+- préparer des captures d'écran pour la galerie / imprimer
+- préparez une vidéo !!!!!
+
+
+J’ai ajouté une fonction d’enregistrement vidéo à mes trois versions de code. J’ai également réalisé des photographies et des vidéos de mes expérimentations. 
+
+![code test 11](images/code-test12.png)
+
+Voici le lien vers l’album contenant les photos et les vidéos : 
+
+Difficultés rencontrées :
+Je suis allée à l’atelier photo pour imprimer les photographies que je souhaite présenter dans un album photo pendant le rendu. Cependant, à cause d’un problème avec l’imprimante, j’ai dû reporter l’impression à demain.
+
+Pour demain :
+Je prévois d’imprimer les photographies et de préparer les autres éléments nécessaires à l’installation.

@@ -180,6 +180,16 @@ Cette omniprésence de la nostalgie soulève des questions sur notre rapport au 
 - J’ai aussi réfléchi à la présentation de mon travail sous forme d’installation. L’idée serait de disposer plusieurs écrans à différentes hauteurs, comme des souvenirs placés à différents niveaux.
 
 - Une difficulté concerne le contrôle des écrans : je souhaitais utiliser un seul clavier pour contrôler les trois expérimentations, mais cette solution est complexe à mettre en place et demande du temps. J’ai donc envisagé une alternative : préparer plusieurs vidéos en boucle, chacune présentant une méthode différente de déformation.
+
+
+9.12.2026 Jour 8 :
+
+- J’ai ajouté la fonction d’enregistrement vidéo aux trois versions de mon code et réalisé des photos et des vidéos de mes expérimentations.
+
+- Je suis allée à l’atelier photo pour imprimer mes photos, mais à cause d’un problème d’imprimante, j’ai dû reporter cela à demain.
+
+- Demain : imprimer les photos et préparer les autres éléments de l’installation.
+
 - **Ce que j'ai fait :**
 - **Problèmes rencontrés :**
 - **Prochaine étape :**
