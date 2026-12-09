@@ -304,3 +304,9 @@ Je suis allée à l’atelier photo pour imprimer les photographies que je souha
 
 Pour demain :
 Je prévois d’imprimer les photographies et de préparer les autres éléments nécessaires à l’installation.
+
+# JOUR 11 — 9.12.2026
+
+- Contrôle de code créatif.
+- Impression de plusieurs versions de photographies sur différents papiers afin de choisir les plus adaptés.
+- Recherche et préparation des matériaux pour le rendu de l’installation.

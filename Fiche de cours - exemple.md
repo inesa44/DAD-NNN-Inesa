@@ -173,7 +173,7 @@ Cette omniprésence de la nostalgie soulève des questions sur notre rapport au 
 
 - Je souhaite rendre la fragmentation plus libre, en mélangeant des fragments provenant de différentes photographies. J’envisage également une nouvelle direction pour mon projet final : une archive numérique collective de souvenirs, sous la forme d’une carte interactive où les fragments déposés par différents utilisateurs pourraient se mélanger et évoluer continuellement.
 
-7.12.2026 Jour 8 :
+7.12.2026 Jour 9 :
 
 - Aujourd’hui, j’ai poursuivi le développement de mon code en ajoutant un mouvement automatique à la zone de fragmentation. J’ai également ajouté la possibilité de charger plusieurs photographies, de les superposer et de sauvegarder le résultat final.
 
@@ -182,13 +182,19 @@ Cette omniprésence de la nostalgie soulève des questions sur notre rapport au 
 - Une difficulté concerne le contrôle des écrans : je souhaitais utiliser un seul clavier pour contrôler les trois expérimentations, mais cette solution est complexe à mettre en place et demande du temps. J’ai donc envisagé une alternative : préparer plusieurs vidéos en boucle, chacune présentant une méthode différente de déformation.
 
 
-9.12.2026 Jour 8 :
+8.12.2026 Jour 10 :
 
 - J’ai ajouté la fonction d’enregistrement vidéo aux trois versions de mon code et réalisé des photos et des vidéos de mes expérimentations.
 
 - Je suis allée à l’atelier photo pour imprimer mes photos, mais à cause d’un problème d’imprimante, j’ai dû reporter cela à demain.
 
 - Demain : imprimer les photos et préparer les autres éléments de l’installation.
+
+9.12.2026 Jour 11 :
+
+- Contrôle de code créatif.
+- Impression de plusieurs versions de photographies sur différents papiers afin de choisir les plus adaptés.
+- Recherche et préparation des matériaux pour le rendu de l’installation.
 
 - **Ce que j'ai fait :**
 - **Problèmes rencontrés :**
