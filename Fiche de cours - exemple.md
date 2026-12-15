@@ -59,57 +59,154 @@ Le projet prendra la forme d’une expérience numérique interactive, dans laqu
 
 L’objectif est d’interroger la frontière entre le souvenir réel et celui que nous inventons.
 
+### Projet 2
+
+#### Sujet du projet
+
+- **Kaléidoscope de souvenirs**
+
+Pour cette deuxième étape de recherche, j’ai décidé de recentrer mon projet sur la déformation visuelle des souvenirs. Plutôt que d’explorer leur reconstruction à travers des objets, je me concentre désormais sur la transformation des images photographiques.
+
+Cette recherche reste liée à mon expérience personnelle et à mes archives, constituées de photographies, de textes et d’autres traces de ma vie. J’ai toujours remarqué à quel point mes souvenirs pouvaient changer avec le temps. Certains événements me semblaient différents lorsque j’essayais de m’en rappeler quelques années plus tard. Mes émotions et ma perception du passé évoluaient également.
+
+Cependant, j’ai compris que même lorsque les documents restent identiques, notre perception des souvenirs change. Je considère donc la mémoire comme un processus de reconstruction permanente, dans lequel les fragments peuvent disparaître, se déplacer, se mélanger ou se déformer sous l’influence de nos émotions et de nos expériences.
+
+À travers mes expérimentations numériques, notamment inspirées du datamoshing, je cherche à matérialiser ces déformations et à explorer visuellement l’instabilité de la mémoire.
+
 
 #### Thématiques de recherche
 
 - **Thématiques que vous souhaitez explorer :**
 
-Je souhaite explorer les thèmes de la mémoire, de la nostalgie et de leur influence sur notre rapport au présent. 
+Je souhaite explorer les thèmes de la mémoire, de la nostalgie et de leur transformation et influence sur notre rapport au présent. 
+
 - **Pourquoi cette thématique vous intéresse-t-elle ? (environ 100 mots) :**
 
 Je m’intéresse particulièrement à la manière dont les souvenirs évoluent avec le temps, à leur idéalisation et à la place qu’ils occupent dans notre vie quotidienne.
 
 J’ai toujours été attachée aux objets et aux souvenirs qu’ils peuvent contenir. Pour moi, certains objets ont une valeur qui dépasse largement leur fonction : ils deviennent des témoins de moments vécus, de personnes ou de périodes de notre vie. Au fil des années, j’ai également remarqué un intérêt grandissant pour la nostalgie autour de moi, notamment à travers la culture, les objets et les références au passé. Cela m’amène à me demander si cet attachement est toujours bénéfique. Cherchons-nous parfois refuge dans une vision idéalisée de nos souvenirs pour échapper aux difficultés du présent ? Jusqu’où peut-on s’accrocher au passé sans oublier de vivre le présent ?
 
+
 #### Outils et techniques
 
 - **Outils que vous comptez utiliser (logiciels, langages de programmation, etc.) :**
 
 Je souhaite principalement travailler sur la création visuelle en 2D et en 3D, en utilisant Procreate pour réaliser les illustrations, les croquis et les recherches graphiques, ainsi que Blender pour explorer la modélisation et la création d’éléments en 3D. Je voudrais également expérimenter la programmation avec p5.js afin de développer les interactions de mon projet, ainsi qu’utiliser HTML et CSS pour construire son interface. Je reste ouverte à la découverte d’autres logiciels et outils au cours du développement.
+
+Je me suis également intéressée au datamoshing, une technique de déformation numérique qui permet de transformer les images de manière imprévisible.
+
 - **Techniques spécifiques que vous souhaitez maîtriser ou expérimenter :**
 
-Je souhaite expérimenter différentes formes de narration interactive, la manipulation et la reconstruction de fragments visuels à travers le mouvement, la rotation et le zoom. Je voudrais également travailler sur les effets de déformation, de répétition et de superposition des images, ainsi que sur la création d’un espace numérique immersif mêlant illustration, 2D et 3D. 
+Je souhaite expérimenter différentes formes de narration interactive, la manipulation et la reconstruction de fragments visuels à travers le mouvement, la rotation et le zoom. Je voudrais également travailler sur les effets de déformation, de répétition et de superposition des images, ainsi que sur la création d’un espace numérique immersif mêlant illustration, les photographies, 2D et 3D. 
 
 #### Références artistiques
 
 - **Argumentaire expliquant la pertinence de votre projet (environ 150 mots) :**
 
-La nostalgie occupe une place importante dans notre société contemporaine. Dans un monde marqué par des changements rapides et une certaine incertitude, le passé devient souvent une source de réconfort et de stabilité. Cet intérêt se manifeste notamment à travers le retour des anciennes technologies, des jeux vidéo, des objets vintage et des références culturelles des décennies précédentes.
+La mémoire occupe une place importante dans notre rapport au passé et à notre identité. Pourtant, elle ne constitue pas un enregistrement fidèle des événements vécus. Avec le temps, les souvenirs se transforment : certains détails disparaissent, d’autres sont déformés, déplacés ou mélangés à de nouvelles expériences. Nos émotions et notre perception du présent influencent également la manière dont nous nous rappelons le passé.
 
-Cependant, notre mémoire ne conserve pas une image exacte du passé. Les souvenirs évoluent, certains détails disparaissent et d’autres sont idéalisés avec le temps. Cette tendance est également exploitée par les entreprises, qui utilisent la nostalgie comme un moyen de créer un lien émotionnel avec les consommateurs et de transformer les souvenirs en produits.
+La nostalgie participe à ce processus en nous poussant parfois à idéaliser certaines périodes de notre vie et à conserver une image différente de la réalité vécue. Dans notre société contemporaine, cette tendance se manifeste notamment à travers le retour des anciennes technologies, des objets vintage et des références culturelles du passé. Elle est également utilisée par les entreprises pour créer des liens émotionnels avec les consommateurs.
 
-Cette omniprésence de la nostalgie soulève des questions sur notre rapport au temps et à la réalité. À force de rechercher du réconfort dans le passé, nous risquons parfois d'en oublier les aspects négatifs et de percevoir le présent de manière moins favorable. Il devient alors important de comprendre pourquoi nous idéalisons certaines périodes de notre vie et dans quelle mesure cette vision influence nos émotions, nos choix et notre perception du monde actuel.
+Il devient alors important de comprendre pourquoi nous idéalisons certaines périodes de notre vie et dans quelle mesure cette vision influence nos émotions, nos choix et notre perception du monde actuel.
+
 - **Références artistiques qui inspirent votre travail (livres, artistes, œuvres, etc.) :**
 
-![recherche 1](images/screen.png)
-![recherche 2](images/screen2.png)
-![recherche 3](images/screen3.png)
 
+## Références artistiques et techniques
+
+### 1. Cornelia Parker — *Cold Dark Matter: An Exploded View* (1991)
+
+Cornelia Parker est une artiste britannique qui explore la transformation des objets à travers des processus de destruction et de reconstruction.
+
+Dans cette installation, elle suspend les fragments d'un abri de jardin explosé autour d'une source lumineuse, créant l'impression d'une explosion figée dans le temps.
+
+**Lien avec mon projet :** cette œuvre m'intéresse par sa manière de conserver et de réorganiser des fragments pour créer une nouvelle composition. Elle fait écho à la reconstruction des souvenirs à partir de fragments dispersés.
+
+[Tate — Cold Dark Matter: An Exploded View](https://www.tate.org.uk/art/artworks/parker-cold-dark-matter-an-exploded-view-t06949/story-cold-dark-matter)
+
+---
+
+### 2. Gustav Metzger — *Auto-Destructive Art*
+
+Gustav Metzger est un artiste britannique à l'origine du concept d'Auto-Destructive Art, dans lequel la destruction et la détérioration font partie intégrante du processus artistique.
+
+**Lien avec mon projet :** son approche m'inspire pour explorer la dégradation progressive des photographies, la disparition de certains détails et la transformation des souvenirs avec le temps.
+
+ [Tate — Auto-Destructive Art](https://www.tate.org.uk/art/art-terms/a/auto-destructive-art)
+
+---
+
+### 3. Jacques Perconte — Art numérique et vidéo expérimentale
+
+Jacques Perconte est un artiste et réalisateur français qui explore les possibilités de transformation des images numériques à travers des déformations, des changements de couleurs et des effets de glitch.
+
+**Lien avec mon projet :** son travail m'intéresse pour sa manière de déformer les images et de remettre en question leur stabilité. Il fait écho à mon exploration de la mémoire comme une image instable qui ne retrouve jamais complètement sa forme originale.
+
+[Site officiel de Jacques Perconte](https://www.jacquesperconte.com/?lang=fr)
+
+---
+
+### 4. Nino Filiu — *Supermosh* / Datamoshing
+
+Nino Filiu est un artiste numérique et développeur français qui travaille à la frontière entre l'art et la technologie. Il est notamment à l'origine de **Supermosh**, un outil open source permettant d'expérimenter le datamoshing directement dans un navigateur web.
+
+**Lien avec mon projet :** son travail m'intéresse pour son approche du code comme outil de création et de transformation des images. Il constitue une référence technique pour mes expérimentations autour de la déformation numérique.
+
+[Supermosh — outil de datamoshing](https://supermosh.github.io/)
+
+[Profil de Nino Filiu](https://ifdigital.institutfrancais.com/fr/professionnel/nino-filiu)
 
 
 ## Actions
 
 ### Présentation orale d'un sujet artistique ou design (documentation de recherche)
 
-// Sujet choisi, membres du groupe, date de passage et lien vers votre présentation :
+#### Présentation de 5 minutes
+
+Bonjour à tous.
+
+Kaléidoscope de souvenirs.
+
+Pour mon projet, j’ai choisi de travailler autour des souvenirs et de leur transformation. Je m’intéresse à la façon dont nos souvenirs évoluent et se déforment avec le temps. Et est-il réellement possible de conserver un souvenir tel qu’il était à l’origine ?
+
+Ce sujet est aussi très personnel. J’ai toujours remarqué à quel point mes propres souvenirs pouvaient changer au fil des années. C’est pourquoi j’ai commencé à constituer des archives personnelles, organisées par années et par mois, dans lesquelles je rassemble des photographies, des textes, des dessins et de la musique.
+
+Mais malgré cette volonté de préserver le passé, j’ai réalisé que même si les documents restent les mêmes, notre perception et nos sentiments envers ces souvenirs changent avec le temps.
+
+Je considère donc la mémoire comme un processus de reconstruction permanente. Lorsque nous essayons de nous rappeler un événement, nous reconstruisons une image à partir de fragments. Ces fragments peuvent être déplacés, réorganisés, superposés ou mélangés à d’autres souvenirs. Certains détails disparaissent, tandis que d’autres sont déformés ou amplifiés par nos émotions et nos expériences.
+
+Pour développer mes recherches, j’ai choisi de travailler avec le code et la programmation créative, notamment avec p5.js.
+
+Le code me permet de créer des déformations dynamiques et de travailler sur la fragmentation, le déplacement et la superposition des photographies. 
+
+Une photographie n’est pas un souvenir en soi. C’est une trace visuelle d’un événement, dont notre perception peut changer au fil du temps.
+
+Dans mes recherches, je me suis notamment inspirée de deux artistes.
+
+Tout d’abord, Cornelia Parker, avec son installation Cold Dark Matter: An Exploded View (1991). Elle transforme les fragments d’un abri de jardin détruit en une nouvelle composition suspendue dans l’espace. Cette œuvre m’intéresse parce qu’elle montre comment les fragments d’un ensemble peuvent être conservés et réorganisés pour créer une nouvelle forme. J’y retrouve un lien avec ma réflexion sur la reconstruction des souvenirs.
+
+Je me suis également intéressée à Gustav Metzger et à son concept d’Auto-Destructive Art, dans lequel la destruction et la détérioration font partie du processus artistique. Cette approche m’a amenée à explorer la dégradation des photographies, la disparition de certains détails et la transformation progressive des Souvenirs !!!
+
+Pour conclure, je souhaite poursuivre ces recherches et explorer davantage les liens entre mémoire, fragmentation et reconstruction.
+
+Même lorsque nous essayons de préserver le passé, nos souvenirs ne restent jamais complètement intacts. Ils continuent de changer avec nous.
 
 ### Accrochage de rendu
 
-// Décrivez ce que vous allez présenter et comment vous comptez le mettre en espace :
+![photo de rendu 1](images/rendu/rendu1.jpg)
+![photo de rendu 2](images/rendu/rendu2.jpg)
+![photo de rendu 3](images/rendu/rendu3.jpg)
+![photo de rendu 4](images/rendu/rendu4.jpg)
 
-### Contribution au logiciel
+Pour présenter mes recherches, j’ai choisi de disposer plusieurs écrans à différentes hauteurs et à différents niveaux dans l’espace. Chaque écran présente une expérimentation et une manière différente de déformer les photographies.
 
-// Décrivez votre participation à la conception de l'outil commun et votre réflexion sur le sens du logiciel :
+Le fait de les placer les uns au-dessus des autres me permet de créer une relation visuelle entre les images, comme si plusieurs souvenirs se superposaient et coexistaient dans un même espace.
+
+J’ai également réalisé un album photographique dans lequel il est possible de retrouver les différentes images déformées issues de mes expérimentations. Il permet de parcourir ces différentes transformations et de les observer plus attentivement.
+
+![photo de l'album 1](images/rendu/album1.jpg)
+![photo de l'album 2](images/rendu/album3.jpg)
+![photo de l'album 3](images/rendu/album2.jpg)
 
 
 
@@ -126,9 +223,17 @@ Cette omniprésence de la nostalgie soulève des questions sur notre rapport au 
 
 ## Commentaires et questions
 
-// Avez-vous des questions ou des préoccupations à propos du cours ou de vos projets ? :
+Ce cours a été très intéressant et enrichissant. Je suis très heureuse d'avoir pu y participer et de développer mon projet dans le cadre de ces séances. Merci pour cette expérience !
 
 ## Journal de bord
+
+
+Vous trouverez ci-dessous un bref compte rendu des différentes étapes de réalisation du projet.
+
+Pour consulter le journal de recherche complet, avec davantage de détails, de photographies et de références, cliquez sur le lien suivant :
+
+🔗 [Journal de recherche](https://github.com/inesa44/DAD-NNN-Inesa/blob/main/README.md)
+
 
 ### JJ/MM/AAAA
 23/11/2026 Jour 1 : 
