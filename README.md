@@ -310,3 +310,23 @@ Je prévois d’imprimer les photographies et de préparer les autres éléments
 - Contrôle de code créatif.
 - Impression de plusieurs versions de photographies sur différents papiers afin de choisir les plus adaptés.
 - Recherche et préparation des matériaux pour le rendu de l’installation.
+
+# JOUR 12 — 11.12.2026
+
+### Accrochage de rendu
+
+Vous trouverez ci-dessous les différents codes p5.js réalisés au cours de mes expérimentations.
+
+- [Expérimentation 1 — p5.js](https://editor.p5js.org/zoyasotnikova3/sketches/sSbKavbO5)
+- [Expérimentation 2 — p5.js](https://editor.p5js.org/zoyasotnikova3/sketches/iDuuKjNiF)
+- [Expérimentation 3 — p5.js](https://editor.p5js.org/zoyasotnikova3/sketches/Gbi1oBj3s)
+
+### Résultats des expérimentations
+
+Vous pouvez retrouver l’ensemble des résultats de mes expérimentations autour de la transformation des souvenirs dans cet album :
+
+[Album — Résultats des expérimentations](https://github.com/inesa44/DAD-NNN-Inesa/tree/main/images/code)
+
+Vous trouverez également ici toutes les vidéos utilisées pour les rendus :
+
+[Vidéos utilisées pour les rendu](https://github.com/inesa44/DAD-NNN-Inesa/tree/main/videos)

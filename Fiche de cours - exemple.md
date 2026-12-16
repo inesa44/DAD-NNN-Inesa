@@ -114,15 +114,26 @@ Il devient alors important de comprendre pourquoi nous idéalisons certaines pé
 
 ## Références artistiques et techniques
 
+Vous trouverez ici quelques références artistiques et techniques qui ont inspiré mon projet.
+
+Pour découvrir l’ensemble des références et en savoir plus sur chacune d’elles, vous pouvez consulter la page suivante :
+
+[Toutes les références](https://github.com/inesa44/DAD-NNN-Inesa/blob/main/R%C3%A9f%C3%A9rences.md)
+
 ### 1. Cornelia Parker — *Cold Dark Matter: An Exploded View* (1991)
 
-Cornelia Parker est une artiste britannique qui explore la transformation des objets à travers des processus de destruction et de reconstruction.
+Cornelia Parker est une artiste britannique dont le travail explore la transformation des objets du quotidien à travers différents processus physiques, notamment la destruction, la compression et la reconstruction.
 
-Dans cette installation, elle suspend les fragments d'un abri de jardin explosé autour d'une source lumineuse, créant l'impression d'une explosion figée dans le temps.
+Dans son installation Cold Dark Matter: An Exploded View (1991), l'artiste fait exploser un abri de jardin rempli d'objets ordinaires. Elle récupère ensuite les fragments et les suspend dans l'espace autour d'une source lumineuse, créant ainsi l'impression d'une explosion figée dans le temps.
 
-**Lien avec mon projet :** cette œuvre m'intéresse par sa manière de conserver et de réorganiser des fragments pour créer une nouvelle composition. Elle fait écho à la reconstruction des souvenirs à partir de fragments dispersés.
+Cette œuvre transforme un événement destructeur en une nouvelle composition. Les objets perdent leur forme et leur fonction initiales, mais leurs fragments continuent d'exister et conservent les traces de leur état précédent.
+
+**Lien avec mon projet :** cette démarche m'intéresse particulièrement dans le cadre de mon projet, car elle interroge la relation entre destruction, mémoire et reconstruction. Elle m'amène à réfléchir à la manière dont des fragments peuvent être conservés, assemblés et transformés pour créer une nouvelle représentation du passé.
 
 [Tate — Cold Dark Matter: An Exploded View](https://www.tate.org.uk/art/artworks/parker-cold-dark-matter-an-exploded-view-t06949/story-cold-dark-matter)
+
+![Cold Dark Matter: An Exploded View](images/The_Story_of_Cold_Dark_Matter.jpg)
+![Cold Dark Matter: An Exploded View](images/The_Story_of_Cold_Dark_Matter2.jpg)
 
 ---
 
@@ -134,6 +145,8 @@ Gustav Metzger est un artiste britannique à l'origine du concept d'Auto-Destruc
 
  [Tate — Auto-Destructive Art](https://www.tate.org.uk/art/art-terms/a/auto-destructive-art)
 
+![Auto-Destructive Art](images/Gustav_Metzger.jpg)
+![Auto-Destructive Art](images/Gustav_Metzger1.jpg)
 ---
 
 ### 3. Jacques Perconte — Art numérique et vidéo expérimentale
@@ -143,6 +156,8 @@ Jacques Perconte est un artiste et réalisateur français qui explore les possib
 **Lien avec mon projet :** son travail m'intéresse pour sa manière de déformer les images et de remettre en question leur stabilité. Il fait écho à mon exploration de la mémoire comme une image instable qui ne retrouve jamais complètement sa forme originale.
 
 [Site officiel de Jacques Perconte](https://www.jacquesperconte.com/?lang=fr)
+
+![Jacques Perconte](images/Jacques_Perconte.png)
 
 ---
 
@@ -156,6 +171,8 @@ Nino Filiu est un artiste numérique et développeur français qui travaille à 
 
 [Profil de Nino Filiu](https://ifdigital.institutfrancais.com/fr/professionnel/nino-filiu)
 
+![Nino Filiu](images/Nino_Filiu1.png)
+![Nino Filiu](images/Nino_Filiu2.png)
 
 ## Actions
 
@@ -208,6 +225,20 @@ J’ai également réalisé un album photographique dans lequel il est possible 
 ![photo de l'album 2](images/rendu/album3.jpg)
 ![photo de l'album 3](images/rendu/album2.jpg)
 
+Vous trouverez ci-dessous les différents codes p5.js réalisés au cours de mes expérimentations.
+
+- [Expérimentation 1 — p5.js](https://editor.p5js.org/zoyasotnikova3/sketches/sSbKavbO5)
+- [Expérimentation 2 — p5.js](https://editor.p5js.org/zoyasotnikova3/sketches/iDuuKjNiF)
+- [Expérimentation 3 — p5.js](https://editor.p5js.org/zoyasotnikova3/sketches/Gbi1oBj3s)
+
+Vous pouvez retrouver l’ensemble des résultats de mes expérimentations autour de la transformation des souvenirs dans cet album :
+
+[Album — Résultats des expérimentations](https://github.com/inesa44/DAD-NNN-Inesa/tree/main/images/code)
+
+Vous trouverez également ici toutes les vidéos utilisées pour les rendus :
+
+[Vidéos utilisées pour les rendu](https://github.com/inesa44/DAD-NNN-Inesa/tree/main/videos)
+
 
 
 ## Planification
@@ -232,7 +263,7 @@ Vous trouverez ci-dessous un bref compte rendu des différentes étapes de réal
 
 Pour consulter le journal de recherche complet, avec davantage de détails, de photographies et de références, cliquez sur le lien suivant :
 
-🔗 [Journal de recherche](https://github.com/inesa44/DAD-NNN-Inesa/blob/main/README.md)
+[Journal de recherche](https://github.com/inesa44/DAD-NNN-Inesa/blob/main/README.md)
 
 
 ### JJ/MM/AAAA
@@ -301,7 +332,8 @@ Pour consulter le journal de recherche complet, avec davantage de détails, de p
 - Impression de plusieurs versions de photographies sur différents papiers afin de choisir les plus adaptés.
 - Recherche et préparation des matériaux pour le rendu de l’installation.
 
-- **Ce que j'ai fait :**
-- **Problèmes rencontrés :**
-- **Prochaine étape :**
-- **Captures / liens :**
+11.12.2026 Jour 11 :
+
+- Accrochage de rendu
+
+
