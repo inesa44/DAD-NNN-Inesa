@@ -318,14 +318,30 @@ Je prévois d’imprimer les photographies et de préparer les autres éléments
 Vous trouverez ci-dessous les différents codes p5.js réalisés au cours de mes expérimentations.
 
 - [Expérimentation 1 — p5.js](https://editor.p5js.org/zoyasotnikova3/sketches/sSbKavbO5)
+![p5.js 1](images/screen11.png)
 - [Expérimentation 2 — p5.js](https://editor.p5js.org/zoyasotnikova3/sketches/iDuuKjNiF)
+![p5.js 2](images/screen22.png)
 - [Expérimentation 3 — p5.js](https://editor.p5js.org/zoyasotnikova3/sketches/Gbi1oBj3s)
+![p5.js 3](images/screen33.png)
 
 ### Résultats des expérimentations
 
 Vous pouvez retrouver l’ensemble des résultats de mes expérimentations autour de la transformation des souvenirs dans cet album :
 
 [Album — Résultats des expérimentations](https://github.com/inesa44/DAD-NNN-Inesa/tree/main/images/code)
+
+quelques exemples:
+
+![expérimentations](images/code/memory-mosaic%20(5).png)
+![expérimentations](images/code/memory-deformee%20(3).png)
+![expérimentations](images/code/memory-experiment%20(39).png)
+![expérimentations](images/code/memory-experiment%20(35).png)
+![expérimentations](images/code/memory-experiment%20(40).png)
+![expérimentations](images/code/memory-experiment%20(30).png)
+![expérimentations](images/code/memory-experiment%20(28).png)
+![expérimentations](images/code/memory-experiment%20(33).png)
+![expérimentations](images/code/memory-experiment%20(47).png)
+![expérimentations](images/code/memory-experiment%20(44).png)
 
 Vous trouverez également ici toutes les vidéos utilisées pour les rendus :
 
