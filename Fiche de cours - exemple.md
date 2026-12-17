@@ -206,6 +206,8 @@ Je me suis également intéressée à Gustav Metzger et à son concept d’Auto-
 
 Pour conclure, je souhaite poursuivre ces recherches et explorer davantage les liens entre mémoire, fragmentation et reconstruction.
 
+Cette réflexion m'a également amenée à imaginer une nouvelle piste pour un projet futur : la création d'un site internet sous la forme d'une grande carte interactive et collective, où chacun pourrait déposer des fragments de ses propres souvenirs. Ces fragments pourraient se mélanger, se superposer et se transformer au contact de ceux des autres, pour former progressivement une sorte de mémoire collective.
+
 Même lorsque nous essayons de préserver le passé, nos souvenirs ne restent jamais complètement intacts. Ils continuent de changer avec nous.
 
 ### Accrochage de rendu
